@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 40c3b243c12560b488bf80615297da56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1325897383536801225
+    second: "Recep\xE7\xE3o da Pousada_0"
+  - first:
+      213: -5243998869936781605
+    second: "Recep\xE7\xE3o da Pousada_1"
+  - first:
+      213: -9195785614736898944
+    second: "Recep\xE7\xE3o da Pousada_2"
+  - first:
+      213: -7417835752529272776
+    second: "Recep\xE7\xE3o da Pousada_3"
+  - first:
+      213: 7217760787728360100
+    second: "Recep\xE7\xE3o da Pousada_4"
+  - first:
+      213: -1826568292855858432
+    second: "Recep\xE7\xE3o da Pousada_5"
+  - first:
+      213: 2618832177584627733
+    second: "Recep\xE7\xE3o da Pousada_6"
+  - first:
+      213: -7367393636043600823
+    second: "Recep\xE7\xE3o da Pousada_7"
+  - first:
+      213: 8782395486209942025
+    second: "Recep\xE7\xE3o da Pousada_8"
+  - first:
+      213: 9116415531832280803
+    second: "Recep\xE7\xE3o da Pousada_9"
+  - first:
+      213: 7708852873048924974
+    second: "Recep\xE7\xE3o da Pousada_10"
+  - first:
+      213: 4474654426737502918
+    second: "Recep\xE7\xE3o da Pousada_11"
+  - first:
+      213: 8142215710227507638
+    second: "Recep\xE7\xE3o da Pousada_12"
+  - first:
+      213: -3492540808886169222
+    second: "Recep\xE7\xE3o da Pousada_13"
+  - first:
+      213: 6651958983333381891
+    second: "Recep\xE7\xE3o da Pousada_14"
+  - first:
+      213: -6848666854305340642
+    second: "Recep\xE7\xE3o da Pousada_15"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 108
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5b45a35a8866210800000000000000
+      internalID: 1325897383536801225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_1"
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 60
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd64edacfc29937b0800000000000000
+      internalID: -5243998869936781605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_2"
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 47
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084c5fa64b1026080800000000000000
+      internalID: -9195785614736898944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_3"
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 48
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830ec483fad8e0990800000000000000
+      internalID: -7417835752529272776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_4"
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 60
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2ea42f133aa2460800000000000000
+      internalID: 7217760787728360100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_5"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 60
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bb552b0d9b6a6e0800000000000000
+      internalID: -1826568292855858432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_6"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 60
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5106b478df5f75420800000000000000
+      internalID: 2618832177584627733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_7"
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 60
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cc52ba582c1c990800000000000000
+      internalID: -7367393636043600823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_8"
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902a980e92651e970800000000000000
+      internalID: 8782395486209942025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_9"
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e687b710a3048e70800000000000000
+      internalID: 9116415531832280803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_10"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23a4d348d85bfa60800000000000000
+      internalID: 7708852873048924974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_11"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca615e4e7a291e30800000000000000
+      internalID: 4474654426737502918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_12"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b927b49c06fef070800000000000000
+      internalID: 8142215710227507638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_13"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 0
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71d8ca73a0088fc0800000000000000
+      internalID: -3492540808886169222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_14"
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3070e06a371805c50800000000000000
+      internalID: 6651958983333381891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Pousada_15"
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13632428c5a4f0a0800000000000000
+      internalID: -6848666854305340642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Recep\xE7\xE3o da Pousada_0": 1325897383536801225
+      "Recep\xE7\xE3o da Pousada_1": -5243998869936781605
+      "Recep\xE7\xE3o da Pousada_10": 7708852873048924974
+      "Recep\xE7\xE3o da Pousada_11": 4474654426737502918
+      "Recep\xE7\xE3o da Pousada_12": 8142215710227507638
+      "Recep\xE7\xE3o da Pousada_13": -3492540808886169222
+      "Recep\xE7\xE3o da Pousada_14": 6651958983333381891
+      "Recep\xE7\xE3o da Pousada_15": -6848666854305340642
+      "Recep\xE7\xE3o da Pousada_2": -9195785614736898944
+      "Recep\xE7\xE3o da Pousada_3": -7417835752529272776
+      "Recep\xE7\xE3o da Pousada_4": 7217760787728360100
+      "Recep\xE7\xE3o da Pousada_5": -1826568292855858432
+      "Recep\xE7\xE3o da Pousada_6": 2618832177584627733
+      "Recep\xE7\xE3o da Pousada_7": -7367393636043600823
+      "Recep\xE7\xE3o da Pousada_8": 8782395486209942025
+      "Recep\xE7\xE3o da Pousada_9": 9116415531832280803
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

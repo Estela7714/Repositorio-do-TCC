@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 249c3147176e4964eb722dbd04185671
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3460512349022082942
+    second: "Dep\xF3sito da Delegacia_0"
+  - first:
+      213: -8113369615561463932
+    second: "Dep\xF3sito da Delegacia_1"
+  - first:
+      213: -4070476199534129135
+    second: "Dep\xF3sito da Delegacia_2"
+  - first:
+      213: 3481699223783762910
+    second: "Dep\xF3sito da Delegacia_3"
+  - first:
+      213: 926984882003859327
+    second: "Dep\xF3sito da Delegacia_4"
+  - first:
+      213: 5045735510619662568
+    second: "Dep\xF3sito da Delegacia_5"
+  - first:
+      213: 1505578161941746939
+    second: "Dep\xF3sito da Delegacia_6"
+  - first:
+      213: 5184510656796810776
+    second: "Dep\xF3sito da Delegacia_7"
+  - first:
+      213: 8303614279172247799
+    second: "Dep\xF3sito da Delegacia_8"
+  - first:
+      213: 5945577726020995816
+    second: "Dep\xF3sito da Delegacia_9"
+  - first:
+      213: 3353278342546047679
+    second: "Dep\xF3sito da Delegacia_10"
+  - first:
+      213: 3706589484262314233
+    second: "Dep\xF3sito da Delegacia_11"
+  - first:
+      213: 903125572565778603
+    second: "Dep\xF3sito da Delegacia_12"
+  - first:
+      213: -253172617262431471
+    second: "Dep\xF3sito da Delegacia_13"
+  - first:
+      213: 5546410867030715322
+    second: "Dep\xF3sito da Delegacia_14"
+  - first:
+      213: 3028553960033578908
+    second: "Dep\xF3sito da Delegacia_15"
+  - first:
+      213: 2945698796074798996
+    second: "Dep\xF3sito da Delegacia_16"
+  - first:
+      213: 6685860477676115981
+    second: "Dep\xF3sito da Delegacia_17"
+  - first:
+      213: 1463100457566462075
+    second: "Dep\xF3sito da Delegacia_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 74
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77505895a5360030800000000000000
+      internalID: 3460512349022082942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_1"
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 73
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487e2053255876f80800000000000000
+      internalID: -8113369615561463932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_2"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 60
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110161c7673c287c0800000000000000
+      internalID: -4070476199534129135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_3"
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 74
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb62684ffa715030800000000000000
+      internalID: 3481699223783762910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_4"
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 73
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f775ffbb6df4ddc00800000000000000
+      internalID: 926984882003859327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_5"
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 74
+        width: 18
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e82f05a6bd060640800000000000000
+      internalID: 5045735510619662568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_6"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 73
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf49f148c53e4e410800000000000000
+      internalID: 1505578161941746939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_7"
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 73
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ed99049f413f740800000000000000
+      internalID: 5184510656796810776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_8"
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 73
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f05ce5413d5c3370800000000000000
+      internalID: 8303614279172247799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_9"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 73
+        width: 32
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eac4f7d07fe28250800000000000000
+      internalID: 5945577726020995816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_10"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 12
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2c778d2ec398e20800000000000000
+      internalID: 3353278342546047679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_11"
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 12
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f057a16f73707330800000000000000
+      internalID: 3706589484262314233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_12"
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 12
+        width: 19
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0ca5c5ceb888c00800000000000000
+      internalID: 903125572565778603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_13"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 12
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113873198dc8c7cf0800000000000000
+      internalID: -253172617262431471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_14"
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb6bb32c4fc8fc40800000000000000
+      internalID: 5546410867030715322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_15"
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 12
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f67ead7c5970a20800000000000000
+      internalID: 3028553960033578908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_16"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 11
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f8553b27931e820800000000000000
+      internalID: 2945698796074798996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_17"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 12
+        width: 18
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0855b56ea2f8cc50800000000000000
+      internalID: 6685860477676115981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dep\xF3sito da Delegacia_18"
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 12
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70e5f34d1afd4410800000000000000
+      internalID: 1463100457566462075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Dep\xF3sito da Delegacia_0": 3460512349022082942
+      "Dep\xF3sito da Delegacia_1": -8113369615561463932
+      "Dep\xF3sito da Delegacia_10": 3353278342546047679
+      "Dep\xF3sito da Delegacia_11": 3706589484262314233
+      "Dep\xF3sito da Delegacia_12": 903125572565778603
+      "Dep\xF3sito da Delegacia_13": -253172617262431471
+      "Dep\xF3sito da Delegacia_14": 5546410867030715322
+      "Dep\xF3sito da Delegacia_15": 3028553960033578908
+      "Dep\xF3sito da Delegacia_16": 2945698796074798996
+      "Dep\xF3sito da Delegacia_17": 6685860477676115981
+      "Dep\xF3sito da Delegacia_18": 1463100457566462075
+      "Dep\xF3sito da Delegacia_2": -4070476199534129135
+      "Dep\xF3sito da Delegacia_3": 3481699223783762910
+      "Dep\xF3sito da Delegacia_4": 926984882003859327
+      "Dep\xF3sito da Delegacia_5": 5045735510619662568
+      "Dep\xF3sito da Delegacia_6": 1505578161941746939
+      "Dep\xF3sito da Delegacia_7": 5184510656796810776
+      "Dep\xF3sito da Delegacia_8": 8303614279172247799
+      "Dep\xF3sito da Delegacia_9": 5945577726020995816
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

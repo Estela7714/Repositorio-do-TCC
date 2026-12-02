@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 4309a67db0c6ad44ba6d7f37bb46ed73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7589492926394670800
+    second: "Recep\xE7\xE3o da Delegacia_0"
+  - first:
+      213: -1533963470373252602
+    second: "Recep\xE7\xE3o da Delegacia_1"
+  - first:
+      213: 1772311922067583043
+    second: "Recep\xE7\xE3o da Delegacia_2"
+  - first:
+      213: 1029938313928139806
+    second: "Recep\xE7\xE3o da Delegacia_3"
+  - first:
+      213: 7227709519687196302
+    second: "Recep\xE7\xE3o da Delegacia_4"
+  - first:
+      213: -7711249410369649477
+    second: "Recep\xE7\xE3o da Delegacia_5"
+  - first:
+      213: -4071657965003855527
+    second: "Recep\xE7\xE3o da Delegacia_6"
+  - first:
+      213: -3356326296823470031
+    second: "Recep\xE7\xE3o da Delegacia_7"
+  - first:
+      213: -1882359428201841307
+    second: "Recep\xE7\xE3o da Delegacia_8"
+  - first:
+      213: -4934893978035143086
+    second: "Recep\xE7\xE3o da Delegacia_9"
+  - first:
+      213: 2682781273386257613
+    second: "Recep\xE7\xE3o da Delegacia_10"
+  - first:
+      213: 8028661945660261346
+    second: "Recep\xE7\xE3o da Delegacia_11"
+  - first:
+      213: 8150361762928881250
+    second: "Recep\xE7\xE3o da Delegacia_12"
+  - first:
+      213: 3295134361943311871
+    second: "Recep\xE7\xE3o da Delegacia_13"
+  - first:
+      213: 4938765949592918860
+    second: "Recep\xE7\xE3o da Delegacia_14"
+  - first:
+      213: -6993083645487256731
+    second: "Recep\xE7\xE3o da Delegacia_15"
+  - first:
+      213: -365947709994026869
+    second: "Recep\xE7\xE3o da Delegacia_16"
+  - first:
+      213: 1215682813526636803
+    second: "Recep\xE7\xE3o da Delegacia_17"
+  - first:
+      213: 4037877513977810549
+    second: "Recep\xE7\xE3o da Delegacia_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de181f0b9b435960800000000000000
+      internalID: 7589492926394670800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_1"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 72
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6021af9d95446bae0800000000000000
+      internalID: -1533963470373252602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_2"
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 72
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34037029d44889810800000000000000
+      internalID: 1772311922067583043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_3"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 71
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14604e80731b4e00800000000000000
+      internalID: 1029938313928139806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_4"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 59
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e1aac938bfd4460800000000000000
+      internalID: 7227709519687196302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_5"
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 59
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb40a7864832cf490800000000000000
+      internalID: -7711249410369649477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_6"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 72
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9592e0547a09e77c0800000000000000
+      internalID: -4071657965003855527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_7"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 72
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138e88ff30feb61d0800000000000000
+      internalID: -3356326296823470031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_8"
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 72
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dfb6eb21480e5e0800000000000000
+      internalID: -1882359428201841307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_9"
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 72
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e300bb21cb38bb0800000000000000
+      internalID: -4934893978035143086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_10"
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 12
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc024aaa572b3520800000000000000
+      internalID: 2682781273386257613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_11"
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 11
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3c6cc70898b6f60800000000000000
+      internalID: 8028661945660261346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_12"
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 12
+        width: 18
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e6d4647d6eb1170800000000000000
+      internalID: 8150361762928881250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_13"
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 11
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff580da6e3baabd20800000000000000
+      internalID: 3295134361943311871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_14"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd746e6750a8440800000000000000
+      internalID: 4938765949592918860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_15"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 11
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b6322b97393fe90800000000000000
+      internalID: -6993083645487256731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_16"
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 11
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8830732f74ebeaf0800000000000000
+      internalID: -365947709994026869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_17"
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 12
+        width: 17
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3097dc3f319fed010800000000000000
+      internalID: 1215682813526636803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Recep\xE7\xE3o da Delegacia_18"
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 11
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e4f23943c690830800000000000000
+      internalID: 4037877513977810549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Recep\xE7\xE3o da Delegacia_0": 7589492926394670800
+      "Recep\xE7\xE3o da Delegacia_1": -1533963470373252602
+      "Recep\xE7\xE3o da Delegacia_10": 2682781273386257613
+      "Recep\xE7\xE3o da Delegacia_11": 8028661945660261346
+      "Recep\xE7\xE3o da Delegacia_12": 8150361762928881250
+      "Recep\xE7\xE3o da Delegacia_13": 3295134361943311871
+      "Recep\xE7\xE3o da Delegacia_14": 4938765949592918860
+      "Recep\xE7\xE3o da Delegacia_15": -6993083645487256731
+      "Recep\xE7\xE3o da Delegacia_16": -365947709994026869
+      "Recep\xE7\xE3o da Delegacia_17": 1215682813526636803
+      "Recep\xE7\xE3o da Delegacia_18": 4037877513977810549
+      "Recep\xE7\xE3o da Delegacia_2": 1772311922067583043
+      "Recep\xE7\xE3o da Delegacia_3": 1029938313928139806
+      "Recep\xE7\xE3o da Delegacia_4": 7227709519687196302
+      "Recep\xE7\xE3o da Delegacia_5": -7711249410369649477
+      "Recep\xE7\xE3o da Delegacia_6": -4071657965003855527
+      "Recep\xE7\xE3o da Delegacia_7": -3356326296823470031
+      "Recep\xE7\xE3o da Delegacia_8": -1882359428201841307
+      "Recep\xE7\xE3o da Delegacia_9": -4934893978035143086
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

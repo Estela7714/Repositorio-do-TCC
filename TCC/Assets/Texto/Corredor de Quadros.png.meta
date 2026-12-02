@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: f7f057c0b47763e4e98cf8ab1c0b107e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2441950204277222696
+    second: Corredor de Quadros_0
+  - first:
+      213: 1087921485522195967
+    second: Corredor de Quadros_1
+  - first:
+      213: -7004348799144478991
+    second: Corredor de Quadros_2
+  - first:
+      213: -1881524269848156649
+    second: Corredor de Quadros_3
+  - first:
+      213: -1310887898400177512
+    second: Corredor de Quadros_4
+  - first:
+      213: 5111569697337567865
+    second: Corredor de Quadros_5
+  - first:
+      213: -5350474823510824619
+    second: Corredor de Quadros_6
+  - first:
+      213: 2642687229698522585
+    second: Corredor de Quadros_7
+  - first:
+      213: 4438074117654972724
+    second: Corredor de Quadros_8
+  - first:
+      213: -8852545287189329882
+    second: Corredor de Quadros_9
+  - first:
+      213: -2211239061304581089
+    second: Corredor de Quadros_10
+  - first:
+      213: -8579044666153972538
+    second: Corredor de Quadros_11
+  - first:
+      213: 4705449919089611010
+    second: Corredor de Quadros_12
+  - first:
+      213: -4639532783855385910
+    second: Corredor de Quadros_13
+  - first:
+      213: 6380542428837445247
+    second: Corredor de Quadros_14
+  - first:
+      213: 996921462797555650
+    second: Corredor de Quadros_15
+  - first:
+      213: -5498052582857898820
+    second: Corredor de Quadros_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corredor de Quadros_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d21dda2a337c1ed0800000000000000
+      internalID: -2441950204277222696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 63
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5d018b3d2191f00800000000000000
+      internalID: 1087921485522195967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_2
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 64
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f63f08b0ed8bce90800000000000000
+      internalID: -7004348799144478991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 63
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716ac6335ab73e5e0800000000000000
+      internalID: -1881524269848156649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_4
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 63
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892cf7bd66acecde0800000000000000
+      internalID: -1310887898400177512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 63
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ae476be81ffe640800000000000000
+      internalID: 5111569697337567865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_6
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 63
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55967fcfe7b4fb5b0800000000000000
+      internalID: -5350474823510824619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_7
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 63
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd34aaa806bca420800000000000000
+      internalID: 2642687229698522585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_8
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 63
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4390ea565e4379d30800000000000000
+      internalID: 4438074117654972724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_9
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 63
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628850fc6f0752580800000000000000
+      internalID: -8852545287189329882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 49
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14e8751ac91051e0800000000000000
+      internalID: -2211239061304581089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cccea1745c11f880800000000000000
+      internalID: -8579044666153972538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_12
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 5
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2011ab755cd1d4140800000000000000
+      internalID: 4705449919089611010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 5
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2458ea3811d9fb0800000000000000
+      internalID: -4639532783855385910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_14
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 5
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ef921988d3c8850800000000000000
+      internalID: 6380542428837445247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_15
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 5
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7d20bd9c6c5dd00800000000000000
+      internalID: 996921462797555650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corredor de Quadros_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 5
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4065a4e4ef2b3b0800000000000000
+      internalID: -5498052582857898820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corredor de Quadros_0: -2441950204277222696
+      Corredor de Quadros_1: 1087921485522195967
+      Corredor de Quadros_10: -2211239061304581089
+      Corredor de Quadros_11: -8579044666153972538
+      Corredor de Quadros_12: 4705449919089611010
+      Corredor de Quadros_13: -4639532783855385910
+      Corredor de Quadros_14: 6380542428837445247
+      Corredor de Quadros_15: 996921462797555650
+      Corredor de Quadros_16: -5498052582857898820
+      Corredor de Quadros_2: -7004348799144478991
+      Corredor de Quadros_3: -1881524269848156649
+      Corredor de Quadros_4: -1310887898400177512
+      Corredor de Quadros_5: 5111569697337567865
+      Corredor de Quadros_6: -5350474823510824619
+      Corredor de Quadros_7: 2642687229698522585
+      Corredor de Quadros_8: 4438074117654972724
+      Corredor de Quadros_9: -8852545287189329882
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
