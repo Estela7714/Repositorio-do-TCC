@@ -3962,6 +3962,8 @@ GameObject:
   - component: {fileID: 502787347}
   - component: {fileID: 502787348}
   - component: {fileID: 502787349}
+  - component: {fileID: 502787351}
+  - component: {fileID: 502787350}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -4153,6 +4155,88 @@ MonoBehaviour:
   container: {fileID: 1267795492}
   slotPrefab: {fileID: 926654748290871113, guid: 0b50e99463857854999c9e6ea149c2f1, type: 3}
   textoDescricao: {fileID: 2021893612}
+--- !u!212 &502787350
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 502787341}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 7111396506342550342, guid: 5c1b1061d75e8b04bba2dc38625ecbe5, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2.49, y: 4.99}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!95 &502787351
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 502787341}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 543feaae497208847899c20aa2df1345, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -7084,7 +7168,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6526a6d7e71e90e4a95b8252fa87f346, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmuletoAltar
-  jaColetado: 0
 --- !u!1 &1072640507
 GameObject:
   m_ObjectHideFlags: 0
@@ -8152,6 +8235,8 @@ GameObject:
   - component: {fileID: 1182828838}
   - component: {fileID: 1182828841}
   - component: {fileID: 1182828842}
+  - component: {fileID: 1182828844}
+  - component: {fileID: 1182828843}
   m_Layer: 10
   m_Name: player
   m_TagString: Player
@@ -8321,6 +8406,46 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!111 &1182828843
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1182828837}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 7400000, guid: aa01f93fa719a0b4996c78adc5b37cad, type: 2}
+  m_Animations:
+  - {fileID: 7400000, guid: aa01f93fa719a0b4996c78adc5b37cad, type: 2}
+  - {fileID: 7400000, guid: a08cb2f272d15c24cbd56592435ef3cd, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
+--- !u!95 &1182828844
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1182828837}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 10c7fbc07a37c4542a0e6f15297973a8, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1215942881
 GameObject:
   m_ObjectHideFlags: 0
@@ -11941,7 +12066,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6526a6d7e71e90e4a95b8252fa87f346, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmuletoAltar
-  jaColetado: 0
 --- !u!1 &1731515871
 GameObject:
   m_ObjectHideFlags: 0
@@ -12525,7 +12649,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6526a6d7e71e90e4a95b8252fa87f346, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmuletoAltar
-  jaColetado: 0
 --- !u!1 &1765010259
 GameObject:
   m_ObjectHideFlags: 0
