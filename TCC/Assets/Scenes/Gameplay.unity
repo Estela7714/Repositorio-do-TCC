@@ -2485,8 +2485,9 @@ MonoBehaviour:
   spriteFechado: {fileID: 5662783821573247211, guid: ebea981f322a0e9458f9c87f65741f02, type: 3}
   spriteAberto: {fileID: -5423623577126835763, guid: 7cf5a51f874b25942ac7da7c8c460b4c, type: 3}
   painelCloseUp: {fileID: 1120950810}
-  imagemMostradorUI: {fileID: 0}
-  spriteMostradorCloseUp: {fileID: 0}
+  imagemMostradorUI: {fileID: 1120950811}
+  spriteMostradorSemPonteiro: {fileID: -8194269369527106198, guid: 602070e58fe57f54f8a2b17f0eb64de0, type: 3}
+  spriteMostradorCompleto: {fileID: 8017976762275071790, guid: d46dea65ea58ac84f80ca4ed9767a2e8, type: 3}
   gavetaAberta: 0
   onGavetaAberta:
     m_PersistentCalls:
@@ -2928,7 +2929,8 @@ MonoBehaviour:
   spriteAberto: {fileID: -5423623577126835763, guid: 7cf5a51f874b25942ac7da7c8c460b4c, type: 3}
   painelCloseUp: {fileID: 1120950810}
   imagemMostradorUI: {fileID: 1120950811}
-  spriteMostradorCloseUp: {fileID: 0}
+  spriteMostradorSemPonteiro: {fileID: 0}
+  spriteMostradorCompleto: {fileID: 0}
   gavetaAberta: 0
   onGavetaAberta:
     m_PersistentCalls:
@@ -4862,8 +4864,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 96.765015, y: -137.25}
-  m_SizeDelta: {x: 193.53, y: 193.54}
+  m_AnchoredPosition: {x: 85.494995, y: -175.23}
+  m_SizeDelta: {x: 170.99, y: 171}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &614036929
 GameObject:
@@ -5331,8 +5333,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjetoInteragivel
   nomeObjeto: "Ati\xE7ador"
-  tipo: 1
-  textoExaminar: 
+  tipo: 0
+  textoExaminar: "Um ati\xE7ador de brasa pesado. N\xE3o tenho motivo para peg\xE1-lo
+    agora..."
   itemParaColetar: {fileID: 11400000, guid: 2c0a160ebe089c74691c85615ae3592d, type: 2}
   textoAoColetar: 
   aoInteragir:
@@ -9073,8 +9076,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -196.11, y: 0.00015321}
-  m_SizeDelta: {x: 1452.27, y: 89.08}
+  m_AnchoredPosition: {x: -139.27, y: 0.00015321}
+  m_SizeDelta: {x: 1338.59, y: 89.08}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1267795493
 MonoBehaviour:
@@ -10568,7 +10571,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0188b10e691473642848229ff3420726, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EventoAticadorLareira
-  aticadorInteragivel: {fileID: 0}
+  aticadorInteragivel: {fileID: 711487971}
   itemAticador: {fileID: 11400000, guid: 2c0a160ebe089c74691c85615ae3592d, type: 2}
   imagemRapidaUI: {fileID: 775104781}
   duracaoImagem: 3
@@ -10641,6 +10644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3146ebb0db3cd614985a2c3bb765a2f3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControleAcessoDelegacia
+  ignorarBloqueioNoEditor: 0
 --- !u!1 &1532555083
 GameObject:
   m_ObjectHideFlags: 0
@@ -12666,7 +12670,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1765010260
 RectTransform:
   m_ObjectHideFlags: 0
@@ -14072,8 +14076,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24.1
-  m_fontSizeBase: 24.1
+  m_fontSize: 17.7
+  m_fontSizeBase: 17.7
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -14141,8 +14145,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 704.15, y: 2.69}
-  m_SizeDelta: {x: 252.88, y: 83.7}
+  m_AnchoredPosition: {x: 680.11, y: 7.5}
+  m_SizeDelta: {x: 247.11, y: 74.08}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2026446098
 GameObject:

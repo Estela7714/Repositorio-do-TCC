@@ -17,7 +17,10 @@ public class RelogioPenduloPuzzle : MonoBehaviour
     [Header("Painel de Close-up do Mostrador (UI)")]
     public GameObject painelCloseUp;
     public Image imagemMostradorUI;
-    public Sprite spriteMostradorCloseUp;
+    [Tooltip("Sprite do relógio de perto SEM o ponteiro (relogio perto)")]
+    public Sprite spriteMostradorSemPonteiro;
+    [Tooltip("Sprite do relógio de perto COM o ponteiro encaixado (relogio perto completo)")]
+    public Sprite spriteMostradorCompleto;
 
     [Header("Estado")]
     public bool gavetaAberta = false;
@@ -39,7 +42,7 @@ public class RelogioPenduloPuzzle : MonoBehaviour
     {
         if (gavetaAberta)
         {
-            AbrirCloseUp("O relógio permanece parado às 03:15. A porta está aberta e a gaveta secreta está vazia.");
+            AbrirCloseUp("O relógio permanece parado às 03:25. A porta está aberta e a gaveta secreta está vazia.");
             return;
         }
 
@@ -54,12 +57,12 @@ public class RelogioPenduloPuzzle : MonoBehaviour
             if (spriteRendererRelogio != null && spriteAberto != null)
                 spriteRendererRelogio.sprite = spriteAberto;
 
-            AbrirCloseUp("Você encaixa o Ponteiro de Relógio no mostrador parado às 03:15. A porta se abre e você pega a Lente de Vidro Vermelho!");
+            AbrirCloseUp("Você encaixa o Ponteiro de Relógio no mostrador. A porta se abre e você pega a Lente de Vidro Vermelho!");
             onGavetaAberta?.Invoke();
         }
         else
         {
-            AbrirCloseUp("Um antigo relógio de pêndulo, parado exatamente às 03:15. Falta um dos ponteiros e há uma pequena gaveta trancada na base.");
+            AbrirCloseUp("Um antigo relógio de pêndulo. Falta um dos ponteiros no mostrador e a porta inferior está trancada.");
         }
     }
 
@@ -67,9 +70,14 @@ public class RelogioPenduloPuzzle : MonoBehaviour
     {
         if (painelCloseUp != null)
         {
-            if (imagemMostradorUI != null && spriteMostradorCloseUp != null)
-                imagemMostradorUI.sprite = spriteMostradorCloseUp;
+            if (imagemMostradorUI != null)
+            {
+                Sprite spriteAtual = gavetaAberta ? spriteMostradorCompleto : spriteMostradorSemPonteiro;
+                if (spriteAtual != null)
+                    imagemMostradorUI.sprite = spriteAtual;
+            }
 
+            painelCloseUp.transform.SetAsLastSibling();
             painelCloseUp.SetActive(true);
         }
 
