@@ -13,13 +13,19 @@ public class PlayerMovement : MonoBehaviour
     private float minWalkX;
     private float maxWalkX;
     private float horizontalInput;
+    private Animator animator;
 
+    private void Awake()
+    {
+        animator = GetComponent<Animator>();
+    }
     private void Update()
     {
         // Não anda enquanto uma mensagem/descrição ou diálogo está na tela
         if (MensagemUI.Aberta || DialogoManager.Aberto)
         {
             horizontalInput = 0f;
+            animator.SetFloat("Blend", -1f);
             return;
         }
 
@@ -37,6 +43,8 @@ public class PlayerMovement : MonoBehaviour
             }
         }
 
+        animator.SetFloat("Blend", horizontalInput != 0f ? 1f : -1f);
+        
         if (horizontalInput != 0f)
         {
             AtualizarDirecao(horizontalInput);
@@ -70,5 +78,6 @@ public class PlayerMovement : MonoBehaviour
     public void StopMovement()
     {
         horizontalInput = 0f;
+        animator.SetFloat("Blend", -1f);
     }
 }

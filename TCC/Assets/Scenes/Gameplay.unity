@@ -8416,7 +8416,7 @@ Animation:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1182828837}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   m_Animation: {fileID: 7400000, guid: aa01f93fa719a0b4996c78adc5b37cad, type: 2}
   m_Animations:
@@ -12689,7 +12689,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 55.035034, y: -491.22754}
+  m_AnchoredPosition: {x: 55.035034, y: -491.22757}
   m_SizeDelta: {x: -258.15, y: -982.445}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1765010261
