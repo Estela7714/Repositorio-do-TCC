@@ -10,10 +10,13 @@ public class QuadroLentePuzzle : MonoBehaviour
     [Tooltip("Marque apenas se quiser que a lente suma do inventário após usar")]
     public bool consumirLenteAoUsar = false;
 
-    [Header("Painel / Imagem Revelada (UI)")]
-    [Tooltip("Arraste a Image ou Painel do Canvas que mostra o quadro visto pela lente")]
+    [Header("Painel / Imagens do Quadro (UI)")]
+    [Tooltip("Arraste o PainelQuadroLente do Canvas")]
     public GameObject painelQuadroRevelado;
     public Image imagemQuadroUI;
+    [Tooltip("Arraste o sprite do quadro normal (sem a lente)")]
+    public Sprite spriteQuadroSemLente;
+    [Tooltip("Arraste o sprite do quadro com os símbolos revelados (com a lente)")]
     public Sprite spriteQuadroComLente;
 
     [Header("Mensagens")]
@@ -34,7 +37,7 @@ public class QuadroLentePuzzle : MonoBehaviour
     // Ligue este método no 'Ao Interagir ()' ou 'Ao Usar Item Correto ()' do ObjetoInteragivel do Quadro
     public void InteragirComQuadro()
     {
-        // Trava: enquanto o evento da lareira não estiver completo, ignora a lente para o evento da lareira ir primeiro
+        // Trava: enquanto o evento da lareira não estiver completo, ignora o quadro para o evento da lareira ir primeiro
         if (EventoAticadorLareira.Instance != null && !EventoAticadorLareira.Instance.EventoConcluido)
         {
             return;
@@ -44,8 +47,10 @@ public class QuadroLentePuzzle : MonoBehaviour
                            && itemLenteVermelha != null
                            && Inventory.Instance.Possui(itemLenteVermelha.itemID);
 
+        // Após o evento da lareira concluir, se ainda não tiver a lente, abre o close-up normal do quadro
         if (!jaRevelado && !possuiLente)
         {
+            AbrirPainelQuadro(spriteQuadroSemLente, mensagemSemLente);
             return;
         }
 
@@ -59,23 +64,29 @@ public class QuadroLentePuzzle : MonoBehaviour
             onQuadroRevelado?.Invoke();
         }
 
-        AbrirImagemRevelada(mensagemComLente);
+        AbrirPainelQuadro(spriteQuadroComLente, mensagemComLente);
     }
 
-    private void AbrirImagemRevelada(string mensagem)
+    private void AbrirPainelQuadro(Sprite spriteExibir, string mensagem)
     {
+        if (!string.IsNullOrEmpty(mensagem))
+            MensagemUI.Mostrar(mensagem);
+
+        StartCoroutine(AtivarPainelNoProximoFrame(spriteExibir));
+    }
+
+    private System.Collections.IEnumerator AtivarPainelNoProximoFrame(Sprite spriteExibir)
+    {
+        yield return null;
+
         if (painelQuadroRevelado != null)
         {
-            if (imagemQuadroUI != null && spriteQuadroComLente != null)
-                imagemQuadroUI.sprite = spriteQuadroComLente;
+            if (imagemQuadroUI != null && spriteExibir != null)
+                imagemQuadroUI.sprite = spriteExibir;
 
             painelQuadroRevelado.SetActive(true);
         }
-
-        if (!string.IsNullOrEmpty(mensagem))
-            MensagemUI.Mostrar(mensagem);
     }
-
     public void FecharImagemRevelada()
     {
         if (painelQuadroRevelado != null)

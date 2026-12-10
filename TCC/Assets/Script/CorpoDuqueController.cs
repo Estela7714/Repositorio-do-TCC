@@ -1,5 +1,7 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 
@@ -9,6 +11,7 @@ public class CorpoDuqueController : MonoBehaviour
     [SerializeField] private GameObject painelCloseUpDuque;
     [SerializeField] private GameObject painelFlashes;
     [SerializeField] private GameObject painelEnigmaFinal;
+    [SerializeField] private GameObject painelVitoria;
 
     [Header("Botões do Close-up")]
     [SerializeField] private Button btnQueimar;
@@ -29,12 +32,19 @@ public class CorpoDuqueController : MonoBehaviour
     [SerializeField] private Sprite[] imagensFlashes;
     [SerializeField] private float tempoPorFlash = 1.2f;
 
+    [Header("Livro do Altar e Vitória")]
+    [SerializeField] private string mensagemLivroBloqueado = "Um livro antigo repousa sobre o altar. Ainda não é hora de tocá-lo.";
+    [SerializeField] private float tempoParaVoltarCena0 = 4f;
+    [SerializeField] private UnityEvent aoConcluirEnigma;
+
     public static bool QueimouCorpoDuque { get; private set; }
+    public static bool EnigmaVencido { get; private set; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetarEstadoDuque()
     {
         QueimouCorpoDuque = false;
+        EnigmaVencido = false;
     }
 
     private void Awake()
@@ -42,6 +52,7 @@ public class CorpoDuqueController : MonoBehaviour
         if (painelCloseUpDuque != null) painelCloseUpDuque.SetActive(false);
         if (painelFlashes != null) painelFlashes.SetActive(false);
         if (painelEnigmaFinal != null) painelEnigmaFinal.SetActive(false);
+        if (painelVitoria != null) painelVitoria.SetActive(false);
 
         if (btnQueimar != null) btnQueimar.onClick.AddListener(EscolherQueimar);
         if (btnNaoQueimar != null) btnNaoQueimar.onClick.AddListener(EscolherNaoQueimar);
@@ -51,7 +62,6 @@ public class CorpoDuqueController : MonoBehaviour
     // Chame este método ao interagir com o corpo do duque na Câmara Secreta
     public void AbrirCloseUpDuque()
     {
-        // Fecha o painel de inventário caso esteja aberto na tela
         if (InventarioUI.Instance != null && InventarioUI.Aberto)
             InventarioUI.Instance.FecharInventario();
 
@@ -63,9 +73,7 @@ public class CorpoDuqueController : MonoBehaviour
         }
 
         if (painelCloseUpDuque != null)
-        {
             painelCloseUpDuque.SetActive(true);
-        }
     }
 
     // Permite fechar o painel para voltar ao corredor e pegar a vela
@@ -87,7 +95,6 @@ public class CorpoDuqueController : MonoBehaviour
             return;
         }
 
-        // Remove a vela do inventário após usar (se itemDataVela estiver preenchido)
         if (Inventory.Instance != null && itemDataVela != null)
             Inventory.Instance.Remover(itemDataVela);
 
@@ -138,5 +145,65 @@ public class CorpoDuqueController : MonoBehaviour
             painelEnigmaFinal.transform.SetAsLastSibling();
             painelEnigmaFinal.SetActive(true);
         }
+    }
+
+    // Chame este método quando o jogador VENCER o Enigma Final
+    public void VencerEnigmaFinal()
+    {
+        EnigmaVencido = true;
+
+        if (painelEnigmaFinal != null)
+            painelEnigmaFinal.SetActive(false);
+
+        PlayerMovement player = FindFirstObjectByType<PlayerMovement>();
+        if (player != null)
+            player.enabled = true;
+
+        aoConcluirEnigma?.Invoke();
+    }
+
+    // Ligue este método no Ao Interagir () do Obj_AltarLivro
+    public void InteragirComLivroAltar()
+    {
+        if (!EnigmaVencido)
+        {
+            if (!string.IsNullOrWhiteSpace(mensagemLivroBloqueado))
+                MensagemUI.Mostrar(mensagemLivroBloqueado);
+            return;
+        }
+
+        StartCoroutine(SequenciaVitoria());
+    }
+
+    private IEnumerator SequenciaVitoria()
+    {
+        if (InventarioUI.Instance != null && InventarioUI.Aberto)
+            InventarioUI.Instance.FecharInventario();
+
+        PlayerMovement player = FindFirstObjectByType<PlayerMovement>();
+        if (player != null)
+        {
+            player.StopMovement();
+            player.enabled = false;
+        }
+
+        if (painelVitoria != null)
+        {
+            painelVitoria.transform.SetAsLastSibling();
+            painelVitoria.SetActive(true);
+        }
+
+        if (tempoParaVoltarCena0 > 0f)
+        {
+            yield return new WaitForSecondsRealtime(tempoParaVoltarCena0);
+            VoltarParaCena0();
+        }
+    }
+
+    // Também pode ser chamado por um botão no PainelVitoria se preferir
+    public void VoltarParaCena0()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(0);
     }
 }

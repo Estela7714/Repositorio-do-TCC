@@ -24,6 +24,8 @@ MonoBehaviour:
     xPosition: 6
   - key: escada_cima
     xPosition: 4.2
+  - key: vindo_lareira
+    xPosition: -7.5
   transitions:
   - triggerX: 4.2
     range: 0.8

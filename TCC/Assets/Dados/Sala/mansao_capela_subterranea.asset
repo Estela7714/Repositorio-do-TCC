@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: mansao_capela_subterranea
   m_EditorClassIdentifier: Assembly-CSharp::RoomData
   roomID: mansao_capela
-  backgroundSprite: {fileID: -2823123190433376525, guid: 0ccb61cfbe1ae1e4b808c03f5376ddb6, type: 3}
+  backgroundSprite: {fileID: 5538678024498818277, guid: d6d8081265a2c4446be4f13384f4465d, type: 3}
   minX: -8.5
   maxX: 8.5
   playerScale: 1
