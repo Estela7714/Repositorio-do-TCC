@@ -15,12 +15,13 @@ public class CorpoDuqueController : MonoBehaviour
     [SerializeField] private Button btnNaoQueimar;
     [Tooltip("Opcional: botão para fechar o close-up e voltar ao corredor caso ainda não tenha pego a vela")]
     [SerializeField] private Button btnFecharCloseUp;
-    [SerializeField] private TextMeshProUGUI textoAviso;
 
-    [Header("Verificação da Vela")]
-    [Tooltip("Fica verdadeiro automaticamente ao pegar a vela no corredor")]
-    public static bool PossuiVela = false;
+    [Header("Verificação da Vela no Inventário")]
     [SerializeField] private bool exigirVelaParaQueimar = true;
+    [Tooltip("Digite exatamente o mesmo itemID configurado no ScriptableObject (ItemData) da Vela")]
+    [SerializeField] private string idItemVela = "vela";
+    [Tooltip("Opcional: arraste o ItemData da Vela aqui se quiser que ela seja removida do inventário ao queimar")]
+    [SerializeField] private ItemData itemDataVela;
     [SerializeField] private string mensagemSemVela = "Você precisa de uma vela acesa para queimar o corpo.";
 
     [Header("Sequência de Imagens (Flashes)")]
@@ -28,13 +29,11 @@ public class CorpoDuqueController : MonoBehaviour
     [SerializeField] private Sprite[] imagensFlashes;
     [SerializeField] private float tempoPorFlash = 1.2f;
 
-    // Guarda a escolha do jogador caso queira diferenciar algo no final
     public static bool QueimouCorpoDuque { get; private set; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetarEstadoDuque()
     {
-        PossuiVela = false;
         QueimouCorpoDuque = false;
     }
 
@@ -52,8 +51,9 @@ public class CorpoDuqueController : MonoBehaviour
     // Chame este método ao interagir com o corpo do duque na Câmara Secreta
     public void AbrirCloseUpDuque()
     {
-        if (textoAviso != null)
-            textoAviso.text = "";
+        // Fecha o painel de inventário caso esteja aberto na tela
+        if (InventarioUI.Instance != null && InventarioUI.Aberto)
+            InventarioUI.Instance.FecharInventario();
 
         PlayerMovement player = FindFirstObjectByType<PlayerMovement>();
         if (player != null)
@@ -64,7 +64,6 @@ public class CorpoDuqueController : MonoBehaviour
 
         if (painelCloseUpDuque != null)
         {
-            painelCloseUpDuque.transform.SetAsLastSibling();
             painelCloseUpDuque.SetActive(true);
         }
     }
@@ -82,15 +81,28 @@ public class CorpoDuqueController : MonoBehaviour
 
     private void EscolherQueimar()
     {
-        if (exigirVelaParaQueimar && !PossuiVela)
+        if (exigirVelaParaQueimar && !TemVelaNoInventario())
         {
-            if (textoAviso != null)
-                textoAviso.text = mensagemSemVela;
+            MensagemUI.Mostrar(mensagemSemVela);
             return;
         }
 
+        // Remove a vela do inventário após usar (se itemDataVela estiver preenchido)
+        if (Inventory.Instance != null && itemDataVela != null)
+            Inventory.Instance.Remover(itemDataVela);
+
         QueimouCorpoDuque = true;
         StartCoroutine(SequenciaFlashesEEnigma());
+    }
+
+    private bool TemVelaNoInventario()
+    {
+        if (Inventory.Instance == null) return false;
+
+        if (itemDataVela != null && !string.IsNullOrWhiteSpace(itemDataVela.itemID))
+            return Inventory.Instance.Possui(itemDataVela.itemID);
+
+        return Inventory.Instance.Possui(idItemVela);
     }
 
     private void EscolherNaoQueimar()

@@ -16,6 +16,10 @@ public class CadeadoSimbolosUI : MonoBehaviour
     [Tooltip("Por padrão: 1 = Lua | 3 = Enforcado | 5 = 3 Gotas de Sangue")]
     public int[] senhaCorreta = { 1, 3, 5 };
 
+    [Header("Mensagens")]
+    [SerializeField] private string mensagemSucesso = "O cadeado se destranca! A porta para o Escritório está aberta.";
+    [SerializeField] private string mensagemErro = "Nada acontece. A charada diz: 'O tempo para quando o nó se aperta; a hora da morte dita o segredo.'";
+
     [Header("Evento ao Destrancar a Porta")]
     public UnityEvent onCadeadoAberto;
 
@@ -30,14 +34,14 @@ public class CadeadoSimbolosUI : MonoBehaviour
         AtualizarTextos();
     }
 
-    // Chame este método ao clicar na porta trancada do Quarto do Dono
+    // Chame este método ao clicar na porta trancada do Escritório
     public void AbrirPainel()
     {
         if (DialogoManager.Aberto || MensagemUI.Aberta) return;
 
         if (resolvido)
         {
-            MensagemUI.Mostrar("O cadeado místico já está aberto.");
+            MensagemUI.Mostrar("O cadeado já está aberto.");
             return;
         }
 
@@ -72,13 +76,13 @@ public class CadeadoSimbolosUI : MonoBehaviour
         {
             resolvido = true;
             FecharPainel();
-            MensagemUI.Mostrar("Os símbolos brilham em vermelho e o cadeado místico se desfaz! A porta para o Quarto do Ocultista está aberta.");
+            MensagemUI.Mostrar(mensagemSucesso);
             onCadeadoAberto?.Invoke();
         }
         else
         {
             FecharPainel();
-            MensagemUI.Mostrar("Nada acontece. A charada diz: 'O tempo para quando o nó se aperta; a hora da morte dita o segredo.'");
+            MensagemUI.Mostrar(mensagemErro);
         }
     }
 
