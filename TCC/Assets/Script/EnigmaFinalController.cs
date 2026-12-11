@@ -25,13 +25,13 @@ public class EnigmaFinalController : MonoBehaviour
     [Tooltip("Ex: se a ordem certa for 2º botão, 5º botão e 1º botão, coloque: 1, 4, 0")]
     [SerializeField] private int[] sequenciaCorreta = new int[3] { 0, 1, 2 };
 
-    [Header("Vitória vs Derrota")]
-    [Tooltip("Arraste o objeto que tem o script FimDeJogoSalaSecreta")]
-    [SerializeField] private FimDeJogoSalaSecreta fimDeJogoVitoria;
+    [Header("Vitória vs Derrota do Enigma")]
+    [Tooltip("Arraste o Obj_CorpoDuque aqui para liberar o Livro do Altar ao vencer")]
+    [SerializeField] private CorpoDuqueController corpoDuqueController;
 
-    [Tooltip("Arraste o Painel de Derrota criado no Canvas")]
-    [SerializeField] private GameObject painelDerrota;
-    [SerializeField] private float tempoExibicaoDerrota = 4f;
+    [Tooltip("Arraste o 2º Painel de Derrota (falha no encantamento) aqui")]
+    [SerializeField] private GameObject painelDerrotaEnigma;
+    [SerializeField] private float tempoExibicaoDerrota = 12f;
     [SerializeField] private int indiceCenaMenu = 0;
 
     private List<int> ordemEscolhida = new List<int>();
@@ -41,8 +41,8 @@ public class EnigmaFinalController : MonoBehaviour
 
     private void Awake()
     {
-        if (painelDerrota != null)
-            painelDerrota.SetActive(false);
+        if (painelDerrotaEnigma != null)
+            painelDerrotaEnigma.SetActive(false);
 
         for (int i = 0; i < botoesOpcoes.Length; i++)
         {
@@ -90,7 +90,6 @@ public class EnigmaFinalController : MonoBehaviour
     {
         if (!enigmaAtivo || finalizado) return;
 
-        // Se clicar em um botão já selecionado, desmarca ele
         if (ordemEscolhida.Contains(indiceBotao))
         {
             ordemEscolhida.Remove(indiceBotao);
@@ -98,7 +97,6 @@ public class EnigmaFinalController : MonoBehaviour
             return;
         }
 
-        // Máximo de 3 escolhas (1, 2, 3)
         if (ordemEscolhida.Count >= 3)
         {
             if (txtFeedback != null)
@@ -158,14 +156,18 @@ public class EnigmaFinalController : MonoBehaviour
         {
             enigmaAtivo = false;
             finalizado = true;
-            gameObject.SetActive(false);
 
-            if (fimDeJogoVitoria != null)
-                fimDeJogoVitoria.AtivarFinal();
+            if (corpoDuqueController != null)
+                corpoDuqueController.VencerEnigmaFinal();
+            else
+            {
+                CorpoDuqueController fallback = FindFirstObjectByType<CorpoDuqueController>();
+                if (fallback != null) fallback.VencerEnigmaFinal();
+                else gameObject.SetActive(false);
+            }
         }
         else
         {
-            // Errou 1 vez: fim de jogo imediato com tela de derrota
             DispararDerrota();
         }
     }
@@ -182,11 +184,10 @@ public class EnigmaFinalController : MonoBehaviour
 
     private IEnumerator SequenciaDerrota()
     {
-        // Mostra a tela de derrota por cima de tudo
-        if (painelDerrota != null)
+        if (painelDerrotaEnigma != null)
         {
-            painelDerrota.transform.SetAsLastSibling();
-            painelDerrota.SetActive(true);
+            painelDerrotaEnigma.transform.SetAsLastSibling();
+            painelDerrotaEnigma.SetActive(true);
         }
 
         yield return new WaitForSecondsRealtime(tempoExibicaoDerrota);

@@ -2629,7 +2629,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4672,6 +4672,7 @@ MonoBehaviour:
   painelFlashes: {fileID: 1468013809}
   painelEnigmaFinal: {fileID: 836812991}
   painelVitoria: {fileID: 1953952571}
+  painelDerrotaQueimar: {fileID: 796874194}
   btnQueimar: {fileID: 158136291}
   btnNaoQueimar: {fileID: 1823648452}
   btnFecharCloseUp: {fileID: 1969490091}
@@ -4679,12 +4680,16 @@ MonoBehaviour:
   idItemVela: Vela
   itemDataVela: {fileID: 11400000, guid: 61369a0c626f5394db53a39a39353a7c, type: 2}
   mensagemSemVela: "Voc\xEA precisa de uma vela acesa para queimar o corpo."
-  imagemFlashUI: {fileID: 0}
-  imagensFlashes: []
+  imagemFlashUI: {fileID: 1468013810}
+  imagensFlashes:
+  - {fileID: 5521935572391360409, guid: d0e69373c3d60394585d8fbcccfbc92a, type: 3}
+  - {fileID: 8743343118895228854, guid: 53f74fb5702394b4cb5fd71e9a9a0b62, type: 3}
   tempoPorFlash: 3
+  mensagemAntesUltimoFlash: O LIVRO!!
+  tempoMensagemUltimoFlash: 2
   mensagemLivroBloqueado: "Um livro antigo repousa sobre o altar. Ainda n\xE3o \xE9
     hora de toc\xE1-lo."
-  tempoParaVoltarCena0: 4
+  tempoParaVoltarCena0: 30
   aoConcluirEnigma:
     m_PersistentCalls:
       m_Calls: []
@@ -4704,7 +4709,7 @@ MonoBehaviour:
   tipo: 0
   textoExaminar: "Espera a\xED... eu reconhe\xE7o esse rosto! \xC9 o homem da pintura
     no corredor! Como ele pode estar assim depois de tanto tempo?! A pele ainda tem
-    cor... parece at\xE9 que acabou de ser colocado ai!"
+    cor... parece at\xE9 que acabou de ser colocado ai..."
   itemParaColetar: {fileID: 0}
   textoAoColetar: 
   aoInteragir:
@@ -5196,7 +5201,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 836812995}
-  - {fileID: 1468013812}
   - {fileID: 762215235}
   - {fileID: 4303229}
   - {fileID: 1120950813}
@@ -5206,15 +5210,17 @@ RectTransform:
   - {fileID: 1247166993}
   - {fileID: 828944804}
   - {fileID: 1654486446}
-  - {fileID: 223297026}
   - {fileID: 2090679345}
   - {fileID: 1765010260}
   - {fileID: 531150362}
   - {fileID: 577909966}
   - {fileID: 22540235}
+  - {fileID: 1468013812}
+  - {fileID: 223297026}
   - {fileID: 775104784}
   - {fileID: 1953952572}
   - {fileID: 796874197}
+  - {fileID: 1622631986}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -5406,7 +5412,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FimDeJogoSalaSecreta
   painelFimDeJogo: {fileID: 1953952571}
-  tempoExibicao: 4
+  tempoExibicao: 30
   nomeCenaMenu: 
   indiceCenaMenu: 0
 --- !u!1 &519420028
@@ -7669,7 +7675,7 @@ GameObject:
   - component: {fileID: 796874196}
   - component: {fileID: 796874195}
   m_Layer: 5
-  m_Name: PainelDerrota
+  m_Name: PainelDerrotaDuquequeima
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7688,7 +7694,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -7724,13 +7730,14 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1960449205}
   m_Father: {fileID: 502787345}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: 0.0050507, y: -0.69}
+  m_SizeDelta: {x: 1920, y: 1073.17}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &806918685
 GameObject:
@@ -8074,9 +8081,9 @@ MonoBehaviour:
   btnLimpar: {fileID: 0}
   txtFeedback: {fileID: 0}
   sequenciaCorreta: 000000000200000004000000
-  fimDeJogoVitoria: {fileID: 0}
-  painelDerrota: {fileID: 796874194}
-  tempoExibicaoDerrota: 4
+  corpoDuqueController: {fileID: 428553682}
+  painelDerrotaEnigma: {fileID: 1622631983}
+  tempoExibicaoDerrota: 30
   indiceCenaMenu: 0
 --- !u!114 &836812993
 MonoBehaviour:
@@ -8669,7 +8676,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: Confirmar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -8678,8 +8685,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4282056863
+  m_fontColor: {r: 0.6226415, g: 0, b: 0.23264885, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -8702,7 +8709,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -13166,7 +13173,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -14038,6 +14045,8 @@ MonoBehaviour:
   alcanceBloqueio: 1.6
   mensagemTrancada: "A porta bateu com for\xE7a e trancou por fora! N\xE3o h\xE1
     como sair agora."
+  nomeFalantePorta: 
+  tempoEntreMensagens: 2
 --- !u!114 &1532497959
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14594,6 +14603,82 @@ MonoBehaviour:
   objetoPreRequisito: {fileID: 0}
   textoPreRequisitoNaoCumprido: "Ainda n\xE3o faz sentido usar isso aqui. Preciso
     investigar outro lugar primeiro."
+--- !u!1 &1622631983
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1622631986}
+  - component: {fileID: 1622631985}
+  - component: {fileID: 1622631984}
+  m_Layer: 5
+  m_Name: PainelDerrotaEncantamento
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1622631984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622631983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1622631985
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622631983}
+  m_CullTransparentMesh: 1
+--- !u!224 &1622631986
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622631983}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2068697804}
+  m_Father: {fileID: 502787345}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0.0050507, y: -0.69}
+  m_SizeDelta: {x: 1920, y: 1073.17}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1625775402
 GameObject:
   m_ObjectHideFlags: 0
@@ -15707,7 +15792,7 @@ GameObject:
   - component: {fileID: 1731515874}
   - component: {fileID: 1731515873}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Txt_HistoriaVitoria
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15729,8 +15814,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -28.81, y: 19.21}
-  m_SizeDelta: {x: 1781.55, y: 562.24}
+  m_AnchoredPosition: {x: 0.000012397766, y: 0.000011444092}
+  m_SizeDelta: {x: 1100, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1731515873
 MonoBehaviour:
@@ -15752,7 +15837,16 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Continua...
+  m_text: "Com o livro finalmente em m\xE3os e o dem\xF4nio afastado de vez, voc\xEA
+    refaz seus passos pelos corredores silenciosos da mans\xE3o at\xE9 cruzar os
+    port\xF5es, onde os primeiros raios de sol da manh\xE3 come\xE7am a cortar a
+    neblina.\n\nSeguindo pelas ruas ainda tranquilas at\xE9 a pousada, voc\xEA recolhe
+    seus pertences e guarda o novo artefato com cuidado. Pela janela, observa os
+    moradores iniciando a rotina como em qualquer outro dia \u2014 completamente
+    alheios ao perigo que rondava a cidade horas atr\xE1s.\n\nA cidade est\xE1 segura,
+    e mais uma rel\xEDquia rara agora pertence \xE0 sua cole\xE7\xE3o. Com a mala
+    pronta e a empolga\xE7\xE3o falando mais alto do que o cansa\xE7o, voc\xEA fecha
+    a porta e segue viagem, pronto para o pr\xF3ximo mist\xE9rio."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -15779,8 +15873,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 300
-  m_fontSizeBase: 300
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -17206,7 +17300,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -17223,6 +17317,149 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1953952571}
+  m_CullTransparentMesh: 1
+--- !u!1 &1960449204
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1960449205}
+  - component: {fileID: 1960449207}
+  - component: {fileID: 1960449206}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1960449205
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960449204}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 796874197}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -15.32}
+  m_SizeDelta: {x: 1200, y: 550}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1960449206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960449204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Assim que as chamas consumiram o corpo do Duque, voc\xEA percebeu o erro
+    tarde demais. Ele n\xE3o era o mal que assombrava a mans\xE3o \u2014 era a \xFAltima
+    \xE2ncora viva que mantinha a entidade contida.\n\nSem o recept\xE1culo para
+    segur\xE1-lo, o dem\xF4nio rompeu o v\xEDnculo imediatamente, mergulhando a capela
+    em trevas antes mesmo que voc\xEA pudesse se aproximar do altar. O livro permaneceu
+    intocado, e a sombra agora avan\xE7a livre sobre a cidade adormecida \u2014 sabendo
+    que ningu\xE9m mais poder\xE1 det\xEA-la antes do amanhecer."
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0.00006138232, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1960449207
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960449204}
   m_CullTransparentMesh: 1
 --- !u!1 &1964139447
 GameObject:
@@ -18533,6 +18770,150 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 296.18555, y: 1098.82}
   m_EdgeRadius: 0
+--- !u!1 &2068697803
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2068697804}
+  - component: {fileID: 2068697806}
+  - component: {fileID: 2068697805}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2068697804
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2068697803}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1622631986}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -15.32}
+  m_SizeDelta: {x: 1200, y: 550}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2068697805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2068697803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Uma um unico erro foi o bastante para inverter o ritual. Em vez de selar
+    a entidade, o encantamento que voc\xEA pronunciou pelo nervosismo despeda\xE7ou
+    as \xFAltimas correntes que a prendiam.\n\nUm sil\xEAncio pesado tomou conta
+    da capela antes que uma presen\xE7a sufocante emergisse das sombras, tomando
+    o lugar por completo. O livro caiu inerte ao ch\xE3o, e o dem\xF4nio que voc\xEA
+    veio banir agora est\xE1 livre para cruzar os port\xF5es em dire\xE7\xE3o \xE0
+    cidade \u2014 onde os moradores dormem sem fazer ideia do pesadelo que acabou
+    de despertar."
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2068697806
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2068697803}
+  m_CullTransparentMesh: 1
 --- !u!1 &2075722171
 GameObject:
   m_ObjectHideFlags: 0

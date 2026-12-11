@@ -14,8 +14,14 @@ public class MansaoStateManager : MonoBehaviour
     public float alcanceBloqueio = 1.6f;
     [TextArea]
     public string mensagemTrancada = "A porta bateu com força e trancou por fora! Não há como sair agora.";
+    [Tooltip("Opcional: nome do falante exibido na caixa de diálogo (ex: Protagonista)")]
+    public string nomeFalantePorta = "";
+    [Tooltip("Evita que a caixa de diálogo reinicie logo após fechar se o jogador continuar andando contra a porta")]
+    public float tempoEntreMensagens = 2.0f;
 
     public event Action OnMansaoEstadoMudou;
+
+    private float proximaMensagemPermitida = 0f;
 
     private void Awake()
     {
@@ -23,13 +29,7 @@ public class MansaoStateManager : MonoBehaviour
         else Destroy(gameObject);
     }
 
-    public void DerrotarBoss()
-    {
-        if (bossDerrotado) return;
-        bossDerrotado = true;
-        Debug.Log("A ilusão foi quebrada! A mansão agora está na versão REAL.");
-        OnMansaoEstadoMudou?.Invoke();
-    }
+  
 
     public bool EstaBloqueadoNaPortaPrincipal(string salaAtualID, float playerX)
     {
@@ -37,7 +37,12 @@ public class MansaoStateManager : MonoBehaviour
 
         if (salaAtualID == idSalaSalao && Mathf.Abs(playerX - posicaoXPortaPrincipal) <= alcanceBloqueio)
         {
-            Debug.Log(mensagemTrancada);
+            if (!MensagemUI.Aberta && Time.unscaledTime >= proximaMensagemPermitida)
+            {
+                proximaMensagemPermitida = Time.unscaledTime + tempoEntreMensagens;
+                MensagemUI.Mostrar(mensagemTrancada, nomeFalantePorta);
+            }
+
             return true;
         }
 

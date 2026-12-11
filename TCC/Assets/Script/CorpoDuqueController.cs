@@ -3,15 +3,18 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-using TMPro;
 
 public class CorpoDuqueController : MonoBehaviour
 {
-    [Header("Painéis")]
+    [Header("Painéis Principais")]
     [SerializeField] private GameObject painelCloseUpDuque;
     [SerializeField] private GameObject painelFlashes;
     [SerializeField] private GameObject painelEnigmaFinal;
+
+    [Header("Painéis de Fim de Jogo")]
     [SerializeField] private GameObject painelVitoria;
+    [Tooltip("Painel de derrota específico para quando o jogador QUEIMAR o Duque")]
+    [SerializeField] private GameObject painelDerrotaQueimar;
 
     [Header("Botões do Close-up")]
     [SerializeField] private Button btnQueimar;
@@ -21,9 +24,7 @@ public class CorpoDuqueController : MonoBehaviour
 
     [Header("Verificação da Vela no Inventário")]
     [SerializeField] private bool exigirVelaParaQueimar = true;
-    [Tooltip("Digite exatamente o mesmo itemID configurado no ScriptableObject (ItemData) da Vela")]
     [SerializeField] private string idItemVela = "vela";
-    [Tooltip("Opcional: arraste o ItemData da Vela aqui se quiser que ela seja removida do inventário ao queimar")]
     [SerializeField] private ItemData itemDataVela;
     [SerializeField] private string mensagemSemVela = "Você precisa de uma vela acesa para queimar o corpo.";
 
@@ -32,9 +33,13 @@ public class CorpoDuqueController : MonoBehaviour
     [SerializeField] private Sprite[] imagensFlashes;
     [SerializeField] private float tempoPorFlash = 1.2f;
 
-    [Header("Livro do Altar e Vitória")]
+    [Header("Diálogo Antes do Último Flash")]
+    [SerializeField] private string mensagemAntesUltimoFlash = "O LIVRO!!";
+    [SerializeField] private float tempoMensagemUltimoFlash = 2.0f;
+
+    [Header("Livro do Altar e Retorno ao Menu")]
     [SerializeField] private string mensagemLivroBloqueado = "Um livro antigo repousa sobre o altar. Ainda não é hora de tocá-lo.";
-    [SerializeField] private float tempoParaVoltarCena0 = 4f;
+    [SerializeField] private float tempoParaVoltarCena0 = 12f;
     [SerializeField] private UnityEvent aoConcluirEnigma;
 
     public static bool QueimouCorpoDuque { get; private set; }
@@ -53,13 +58,13 @@ public class CorpoDuqueController : MonoBehaviour
         if (painelFlashes != null) painelFlashes.SetActive(false);
         if (painelEnigmaFinal != null) painelEnigmaFinal.SetActive(false);
         if (painelVitoria != null) painelVitoria.SetActive(false);
+        if (painelDerrotaQueimar != null) painelDerrotaQueimar.SetActive(false);
 
         if (btnQueimar != null) btnQueimar.onClick.AddListener(EscolherQueimar);
         if (btnNaoQueimar != null) btnNaoQueimar.onClick.AddListener(EscolherNaoQueimar);
         if (btnFecharCloseUp != null) btnFecharCloseUp.onClick.AddListener(FecharCloseUpDuque);
     }
 
-    // Chame este método ao interagir com o corpo do duque na Câmara Secreta
     public void AbrirCloseUpDuque()
     {
         if (InventarioUI.Instance != null && InventarioUI.Aberto)
@@ -76,7 +81,6 @@ public class CorpoDuqueController : MonoBehaviour
             painelCloseUpDuque.SetActive(true);
     }
 
-    // Permite fechar o painel para voltar ao corredor e pegar a vela
     public void FecharCloseUpDuque()
     {
         if (painelCloseUpDuque != null)
@@ -99,7 +103,7 @@ public class CorpoDuqueController : MonoBehaviour
             Inventory.Instance.Remover(itemDataVela);
 
         QueimouCorpoDuque = true;
-        StartCoroutine(SequenciaFlashesEEnigma());
+        StartCoroutine(SequenciaFimDeJogo(painelDerrotaQueimar));
     }
 
     private bool TemVelaNoInventario()
@@ -130,6 +134,13 @@ public class CorpoDuqueController : MonoBehaviour
 
             for (int i = 0; i < imagensFlashes.Length; i++)
             {
+                // Antes da última imagem, exibe "O LIVRO!!" na caixa de diálogo
+                if (i == imagensFlashes.Length - 1 && !string.IsNullOrWhiteSpace(mensagemAntesUltimoFlash))
+                {
+                    MensagemUI.Mostrar(mensagemAntesUltimoFlash);
+                    yield return new WaitForSecondsRealtime(tempoMensagemUltimoFlash);
+                }
+
                 if (imagemFlashUI != null)
                     imagemFlashUI.sprite = imagensFlashes[i];
 
@@ -139,7 +150,6 @@ public class CorpoDuqueController : MonoBehaviour
             painelFlashes.SetActive(false);
         }
 
-        // Inicia o Enigma Final das 5 opções
         if (painelEnigmaFinal != null)
         {
             painelEnigmaFinal.transform.SetAsLastSibling();
@@ -147,7 +157,6 @@ public class CorpoDuqueController : MonoBehaviour
         }
     }
 
-    // Chame este método quando o jogador VENCER o Enigma Final
     public void VencerEnigmaFinal()
     {
         EnigmaVencido = true;
@@ -162,7 +171,6 @@ public class CorpoDuqueController : MonoBehaviour
         aoConcluirEnigma?.Invoke();
     }
 
-    // Ligue este método no Ao Interagir () do Obj_AltarLivro
     public void InteragirComLivroAltar()
     {
         if (!EnigmaVencido)
@@ -172,11 +180,14 @@ public class CorpoDuqueController : MonoBehaviour
             return;
         }
 
-        StartCoroutine(SequenciaVitoria());
+        StartCoroutine(SequenciaFimDeJogo(painelVitoria));
     }
 
-    private IEnumerator SequenciaVitoria()
+    private IEnumerator SequenciaFimDeJogo(GameObject painelAlvo)
     {
+        if (painelCloseUpDuque != null) painelCloseUpDuque.SetActive(false);
+        if (painelEnigmaFinal != null) painelEnigmaFinal.SetActive(false);
+
         if (InventarioUI.Instance != null && InventarioUI.Aberto)
             InventarioUI.Instance.FecharInventario();
 
@@ -187,10 +198,10 @@ public class CorpoDuqueController : MonoBehaviour
             player.enabled = false;
         }
 
-        if (painelVitoria != null)
+        if (painelAlvo != null)
         {
-            painelVitoria.transform.SetAsLastSibling();
-            painelVitoria.SetActive(true);
+            painelAlvo.transform.SetAsLastSibling();
+            painelAlvo.SetActive(true);
         }
 
         if (tempoParaVoltarCena0 > 0f)
@@ -200,7 +211,6 @@ public class CorpoDuqueController : MonoBehaviour
         }
     }
 
-    // Também pode ser chamado por um botão no PainelVitoria se preferir
     public void VoltarParaCena0()
     {
         Time.timeScale = 1f;
