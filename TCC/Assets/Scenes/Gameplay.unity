@@ -4288,6 +4288,7 @@ GameObject:
   - component: {fileID: 393534181}
   - component: {fileID: 393534180}
   - component: {fileID: 393534182}
+  - component: {fileID: 393534183}
   m_Layer: 0
   m_Name: GerenciadorDeAudio
   m_TagString: Untagged
@@ -4420,25 +4421,84 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GerenciadorDeAudio
   sons:
-  - nome: Vozes
+  - nome: sussurros
     audio: {fileID: 8300000, guid: 272be144c49d75148b4496e5fde3667a, type: 3}
+    volume: 0.277
+    loop: 1
+    usarTrechoDoAudio: 1
+    inicioDoTrecho: 0
+    fimDoTrecho: 2
+    tocarAoIniciarJogo: 0
+    tocarAoEntrarNaSala: {fileID: 0}
+    tocarAoSairDaSala: {fileID: 0}
+    tocarAoIniciarDialogo: {fileID: 0}
+    tocarAoTerminarDialogo: {fileID: 0}
+    salaDeOrigem: {fileID: 0}
+    salaDeDestino: {fileID: 0}
+    tocarNosDoisSentidos: 0
+    pararAoTrocarSala: 0
+    pararAoEntrarNaSala: {fileID: 11400000, guid: 40904c1720dcc834081aea66f9fd0b01, type: 2}
+    pararAoSairDaSala: {fileID: 0}
+    pararAoIniciarDialogo: {fileID: 0}
+    pararAoTerminarDialogo: {fileID: 0}
+  - nome: passos
+    audio: {fileID: 8300000, guid: 9db52c4c91f21254db8f7aaf4ce64a56, type: 3}
     volume: 1
     loop: 1
     usarTrechoDoAudio: 0
     inicioDoTrecho: 0
     fimDoTrecho: 0
+    tocarAoIniciarJogo: 0
     tocarAoEntrarNaSala: {fileID: 0}
     tocarAoSairDaSala: {fileID: 0}
     tocarAoIniciarDialogo: {fileID: 0}
     tocarAoTerminarDialogo: {fileID: 0}
-    salaDeOrigem: {fileID: 11400000, guid: aad0f40d8b29f0e49b59d86b5628339e, type: 2}
-    salaDeDestino: {fileID: 11400000, guid: 40904c1720dcc834081aea66f9fd0b01, type: 2}
-    tocarNosDoisSentidos: 1
+    salaDeOrigem: {fileID: 0}
+    salaDeDestino: {fileID: 0}
+    tocarNosDoisSentidos: 0
     pararAoTrocarSala: 0
     pararAoEntrarNaSala: {fileID: 0}
     pararAoSairDaSala: {fileID: 0}
     pararAoIniciarDialogo: {fileID: 0}
     pararAoTerminarDialogo: {fileID: 0}
+  - nome: vento
+    audio: {fileID: 8300000, guid: ab947386594ca794c95ae5f56f911cc1, type: 3}
+    volume: 1
+    loop: 1
+    usarTrechoDoAudio: 0
+    inicioDoTrecho: 0
+    fimDoTrecho: 0
+    tocarAoIniciarJogo: 1
+    tocarAoEntrarNaSala: {fileID: 0}
+    tocarAoSairDaSala: {fileID: 0}
+    tocarAoIniciarDialogo: {fileID: 0}
+    tocarAoTerminarDialogo: {fileID: 0}
+    salaDeOrigem: {fileID: 0}
+    salaDeDestino: {fileID: 0}
+    tocarNosDoisSentidos: 0
+    pararAoTrocarSala: 0
+    pararAoEntrarNaSala: {fileID: 0}
+    pararAoSairDaSala: {fileID: 0}
+    pararAoIniciarDialogo: {fileID: 0}
+    pararAoTerminarDialogo: {fileID: 0}
+--- !u!114 &393534183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393534179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fdc12110d7464f4f8573c25405b2d83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EventoSussurrosNoite1
+  idSalaEntradaCidade: entrada_cidade
+  idSalaBeco: beco_escuro
+  nomeSomSussurros: sussurros
+  mensagemEntradaCidade: "os sons est\xE3o vindo do beco a frente seria melhor da
+    uma olhada"
+  nomeFalante: 
 --- !u!1 &421780647
 GameObject:
   m_ObjectHideFlags: 0
@@ -11198,6 +11258,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 393534183}
+        m_TargetAssemblyTypeName: EventoSussurrosNoite1, Assembly-CSharp
+        m_MethodName: ConcluirConversaSenhora
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   mensagemSemMaisNada: "Parece que eu n\xE3o vou conseguir mais nada."
 --- !u!61 &1170898666
 BoxCollider2D:
@@ -11341,6 +11413,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 4
   spriteOlhaParaEsquerda: 0
+  nomeSomPasso: passos
 --- !u!212 &1182828839
 SpriteRenderer:
   serializedVersion: 3
@@ -13999,6 +14072,9 @@ MonoBehaviour:
     raiz: {fileID: 1538420530}
   mensagemBloqueioAtendente: Melhor ir para a pousada primeiro antes de sair explorando
     a cidade.
+  idSalaBeco: beco_escuro
+  mensagemBloqueioBeco: "N\xE3o tenho motivos para entrar nesse beco escuro agora.
+    Melhor conversar com as pessoas na pra\xE7a primeiro."
   idSalaDelegacia: rua_lojas
   mensagemBloqueioDelegacia: "A delegacia est\xE1 fechada esta noite. Melhor voltar
     amanh\xE3."
@@ -15321,7 +15397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96870dac6b4fb18498f2e9fe0671923c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BloqueioAtendentePousada
-  ignorarBarreiraNoEditor: 1
+  ignorarBarreiraNoEditor: 0
 --- !u!1 &1697787691
 GameObject:
   m_ObjectHideFlags: 0

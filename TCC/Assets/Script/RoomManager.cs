@@ -32,6 +32,11 @@ public class RoomManager : MonoBehaviour
     [TextArea(2, 4)]
     [SerializeField] private string mensagemBloqueioAtendente = "Melhor falar com a atendente da pousada primeiro antes de sair explorando a cidade.";
 
+    [Header("Bloqueio do Beco (Antes de Falar com a Senhora da Praça - Noite 1)")]
+    [SerializeField] private string idSalaBeco = "beco_escuro";
+    [TextArea(2, 4)]
+    [SerializeField] private string mensagemBloqueioBeco = "Não tenho motivos para entrar nesse beco escuro agora. Melhor conversar com as pessoas na praça primeiro.";
+
     [Header("Bloqueio da Delegacia (Dia 1)")]
     [Tooltip("Coloque o Target Room ID exato da delegacia configurado no RoomData.")]
     [SerializeField] private string idSalaDelegacia = "delegacia";
@@ -96,9 +101,17 @@ public class RoomManager : MonoBehaviour
 
                     // Impede ir para a praça ou para o beco antes de falar com a atendente da pousada
                     if (!BloqueioAtendentePousada.jaFalouComAtendente &&
-                        (transition.targetRoomID == "praca_central" || transition.targetRoomID == "beco_escuro"))
+                        (transition.targetRoomID == "praca_central" || transition.targetRoomID == idSalaBeco))
                     {
                         MensagemUI.Mostrar(mensagemBloqueioAtendente);
+                        break;
+                    }
+
+                    // Impede entrar no beco antes de falar com a senhora da praça na Noite 1
+                    if (transition.targetRoomID == idSalaBeco &&
+                        !EventoSussurrosNoite1.JaFalouComSenhora)
+                    {
+                        MensagemUI.Mostrar(mensagemBloqueioBeco);
                         break;
                     }
 
@@ -133,6 +146,7 @@ public class RoomManager : MonoBehaviour
             return;
         }
 
+        string salaAnterior = currentRoom != null ? currentRoom.roomID : "";
         currentRoom = roomDatabase[roomId];
 
         // 1. Troca o cenário visual
@@ -169,6 +183,13 @@ public class RoomManager : MonoBehaviour
         float targetY = currentRoom.usarCustomY ? currentRoom.playerY : defaultPlayerY;
         playerTransform.position = new Vector3(spawnX, targetY, playerTransform.position.z);
         playerMovement.StopMovement();
+
+        // 5. Atualiza áudios e eventos de troca de sala
+        if (GerenciadorDeAudio.Instance != null)
+            GerenciadorDeAudio.Instance.AoTrocarSala(salaAnterior, roomId);
+
+        if (EventoSussurrosNoite1.Instance != null)
+            EventoSussurrosNoite1.Instance.VerificarSalaAtual(roomId);
     }
 
     private void AtualizarObjetosDaSala(string roomId)

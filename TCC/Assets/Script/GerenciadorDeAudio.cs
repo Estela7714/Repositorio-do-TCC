@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using System.Collections.Generic;
 
@@ -18,6 +17,7 @@ public class GerenciadorDeAudio : MonoBehaviour
         public float volume = 1f;
 
         public bool loop;
+
         [Header("Trecho do audio")]
 
         public bool usarTrechoDoAudio;
@@ -30,6 +30,7 @@ public class GerenciadorDeAudio : MonoBehaviour
 
         [Header("Quando comecar")]
 
+        public bool tocarAoIniciarJogo;
         public RoomData tocarAoEntrarNaSala;
         public RoomData tocarAoSairDaSala;
         public NPCInteragivel tocarAoIniciarDialogo;
@@ -54,7 +55,7 @@ public class GerenciadorDeAudio : MonoBehaviour
     public Som[] sons;
 
     private Dictionary<string, AudioSource> fontes =
-        new Dictionary<string, AudioSource>();
+        new Dictionary<string, AudioSource>(System.StringComparer.OrdinalIgnoreCase);
 
     private void Awake()
     {
@@ -62,12 +63,14 @@ public class GerenciadorDeAudio : MonoBehaviour
 
         foreach (Som som in sons)
         {
-            if (string.IsNullOrEmpty(som.nome))
+            if (string.IsNullOrWhiteSpace(som.nome))
                 continue;
 
-            if (fontes.ContainsKey(som.nome))
+            string chave = som.nome.Trim();
+
+            if (fontes.ContainsKey(chave))
             {
-                Debug.LogWarning("Nome de som repetido: " + som.nome);
+                Debug.LogWarning("Nome de som repetido: " + chave);
                 continue;
             }
 
@@ -80,7 +83,18 @@ public class GerenciadorDeAudio : MonoBehaviour
             fonte.playOnAwake = false;
             fonte.spatialBlend = 0f;
 
-            fontes.Add(som.nome, fonte);
+            fontes.Add(chave, fonte);
+        }
+    }
+
+    private void Start()
+    {
+        foreach (Som som in sons)
+        {
+            if (som.tocarAoIniciarJogo && !string.IsNullOrWhiteSpace(som.nome))
+            {
+                TocarSom(som.nome);
+            }
         }
     }
 
@@ -88,17 +102,16 @@ public class GerenciadorDeAudio : MonoBehaviour
     {
         foreach (Som som in sons)
         {
-            if (!som.usarTrechoDoAudio)
+            if (!som.usarTrechoDoAudio || string.IsNullOrWhiteSpace(som.nome))
                 continue;
 
-            if (!fontes.TryGetValue(som.nome, out AudioSource fonte))
+            if (!fontes.TryGetValue(som.nome.Trim(), out AudioSource fonte))
                 continue;
 
             if (fonte.clip == null || !fonte.isPlaying)
                 continue;
 
             float inicio = Mathf.Clamp(som.inicioDoTrecho, 0f, fonte.clip.length);
-
             float fim = Mathf.Clamp(som.fimDoTrecho, inicio, fonte.clip.length);
 
             if (fonte.time >= fim)
@@ -114,24 +127,33 @@ public class GerenciadorDeAudio : MonoBehaviour
             }
         }
     }
+
     public void TocarSom(string nome)
     {
-        if (fontes.TryGetValue(nome, out AudioSource fonte))
+        if (string.IsNullOrWhiteSpace(nome))
+            return;
+
+        string chave = nome.Trim();
+
+        if (fontes.TryGetValue(chave, out AudioSource fonte))
         {
             if (fonte.clip == null)
                 return;
 
-            Som som = System.Array.Find(sons, s => s.nome == nome);
+            Som som = System.Array.Find(
+                sons,
+                s => !string.IsNullOrWhiteSpace(s.nome) &&
+                     s.nome.Trim().Equals(chave, System.StringComparison.OrdinalIgnoreCase)
+            );
 
             fonte.Stop();
 
-            if (som.usarTrechoDoAudio)
+            if (som != null && som.usarTrechoDoAudio)
             {
                 fonte.loop = false;
-
                 fonte.time = Mathf.Clamp(som.inicioDoTrecho, 0f, fonte.clip.length);
             }
-            else
+            else if (som != null)
             {
                 fonte.loop = som.loop;
                 fonte.time = 0f;
@@ -143,7 +165,10 @@ public class GerenciadorDeAudio : MonoBehaviour
 
     public void PararSom(string nome)
     {
-        if (fontes.TryGetValue(nome, out AudioSource fonte))
+        if (string.IsNullOrWhiteSpace(nome))
+            return;
+
+        if (fontes.TryGetValue(nome.Trim(), out AudioSource fonte))
         {
             fonte.Stop();
         }
